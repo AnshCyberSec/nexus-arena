@@ -20,7 +20,7 @@ const Footer = () => {
           <div className="flex items-center gap-4">
             {/* LinkedIn */}
             <a
-              href="https://www.linkedin.com/in/anshuman-dalabehera-a00727281/"
+              href="https://www.linkedin.com/in/indira-priyadarshini-nayak/"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2.5 bg-[#171717] text-gray-400 hover:text-[#0A66C2] rounded-full border border-white/5 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(10,102,194,0.3)]"
@@ -31,7 +31,7 @@ const Footer = () => {
 
             {/* GitHub */}
             <a
-              href="https://github.com/AnshCyberSec"
+              href="https://github.com/indira-codes"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2.5 bg-[#171717] text-gray-400 hover:text-white rounded-full border border-white/5 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(255,255,255,0.2)]"
@@ -42,7 +42,7 @@ const Footer = () => {
 
             {/* Email */}
             <a
-              href="mailto:anshumananshuman63@gmail.com"
+              href="mailto:indirapriyadarshininayak4@gmail.com"
               className="p-2.5 bg-[#171717] text-gray-400 hover:text-red-500 rounded-full border border-white/5 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_0_15px_rgba(239,68,68,0.3)]"
               title="Email"
             >
